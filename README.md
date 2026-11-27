@@ -59,7 +59,7 @@ At **Bosun**, I explore related questions through tools people can inspect.
 
 ## I also have a blog! See my latest posts
 <!--START_SECTION:blog_posts-->
-- [AI security after discovery: capability is not deployment confidence](https://site-green-zeta-77.vercel.app/writing/ai-security-evidence-update/) - Oct 10 2026
+- [AI security after discovery: capability is not deployment confidence](https://ggofri.com/writing/ai-security-evidence-update/) - Oct 10 2026
 <!--END_SECTION:blog_posts-->
 
 <details>
