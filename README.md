@@ -76,7 +76,6 @@ At **Bosun**, I explore related questions through tools people can inspect.
 - ✨ Created repository or branch [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Nov 25
 - 🚀 Pushed commits to [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Nov 13
 - 🚀 Pushed commits to [bosun-sh/ohtools](https://github.com/bosun-sh/ohtools) - Nov 05
-- 🚀 Pushed commits to [bosun-sh/ohtools](https://github.com/bosun-sh/ohtools) - Nov 05
 <!--END_SECTION:activity-->
 
 </details>
