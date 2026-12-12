@@ -67,6 +67,10 @@ At **Bosun**, I explore related questions through tools people can inspect.
 
 ## :zap: Recent activity
 <!--START_SECTION:activity-->
+- 🔄 Opened/updated PR in [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Dec 11
+- 🚀 Pushed commits to [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Dec 11
+- 🚀 Pushed commits to [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Dec 11
+- ✨ Created repository or branch [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Dec 11
 - 🚀 Pushed commits to [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Dec 04
 - 🚀 Pushed commits to [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Dec 04
 - 🚀 Pushed commits to [ggofri/vercel-skills](https://github.com/ggofri/vercel-skills) - Dec 04
