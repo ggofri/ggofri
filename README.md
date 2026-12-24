@@ -70,7 +70,6 @@ At **Bosun**, I explore related questions through tools people can inspect.
 - 🔄 Opened/updated PR in [bosun-sh/skills](https://github.com/bosun-sh/skills) - Dec 23
 - 🔄 Opened/updated PR in [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Dec 23
 - ✨ Created repository or branch [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Dec 17
-- 🚀 Pushed commits to [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Dec 17
 - 🔄 Opened/updated PR in [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Dec 17
 - 🔄 Opened/updated PR in [bosun-sh/logbook](https://github.com/bosun-sh/logbook) - Dec 14
 - 💬 Commented on issue in [vercel-labs/skills](https://github.com/vercel-labs/skills) - Dec 04
